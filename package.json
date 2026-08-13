@@ -1,0 +1,18 @@
+{
+  "name": "chalker",
+  "private": true,
+  "version": "1.0.0",
+  "license": "0BSD",
+  "type": "module",
+  "description": "Chalker — a darts counter for X01 games. No accounts, no server, no ads.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  }
+}
